@@ -49,7 +49,8 @@ const DESIGN_CATEGORIES = [
   'Graphic Designs',
   'Illustrations',
   'Print Designs',
-  'Digital Art'
+  'Digital Art',
+  'Kids'
 ];
 
 const ACCEPTED_FILE_TYPES: Record<string, string[]> = {

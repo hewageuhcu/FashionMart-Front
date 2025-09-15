@@ -69,7 +69,7 @@ export default function DesignerDashboard() {
       views: 234,
       sales: 12,
       revenue: 480.00,
-      image: '/images/designs/geometric-abstract.jpg'
+      imageUrl: '/images/designs/geometric-abstract.jpg'
     },
     {
       id: 2,

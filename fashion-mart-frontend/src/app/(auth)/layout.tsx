@@ -15,7 +15,7 @@ export default function AuthLayout({ children }: { children: ReactNode }) {
       </div>
 
       {/* Content */}
-      <div className="flex min-h-screen">
+      <div className="flex min-h-screen items-center justify-center">
         {children}
       </div>
 
